@@ -30,7 +30,7 @@ APHLongMessage = APHLongMessage or {}
 local LMSG = APHLongMessage
 
 LMSG.name = "APH-LongMessage"
-LMSG.VERSION = "2026.12.08.22.04"
+LMSG.VERSION = "2026.12.08.22.31"
 
 local DEFAULTS = {
 	enabled = true,
