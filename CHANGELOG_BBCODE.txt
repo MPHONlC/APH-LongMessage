@@ -1,0 +1,5 @@
+[b][COLOR="Orange"]Version 2026.12.02.14.09[/COLOR]: [COLOR="Gray"][i](12/02/2026)[/i][/COLOR][/b]
+
+[LIST]
+[*] Initial public release.
+[/LIST]
